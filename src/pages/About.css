@@ -1,0 +1,29 @@
+
+.about {
+    background-color: lightblue;
+    text-align: center;
+    padding: 60px;
+}
+
+.about h1 {
+    color: navy;
+}
+
+.skills {
+    background-color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.education {
+    background-color: lightblue;
+    text-align: center;
+    padding: 40px;
+}
+
+.mission {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
